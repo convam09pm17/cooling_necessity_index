@@ -1,0 +1,5 @@
+{
+  "name": "冷房指数計算機",
+  "description": "気温と湿度から冷房の必要性を計算するアプリです。",
+  "requestFramePermissions": ["geolocation"]
+}
